@@ -1,0 +1,6 @@
+{
+  "name": "QRCraft Studio",
+  "description": "Convert any text, link, Wi-Fi credential, or contact card into a custom-designed QR code with frames, shapes, colors, and logos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

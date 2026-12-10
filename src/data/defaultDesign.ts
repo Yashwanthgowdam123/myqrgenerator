@@ -1,0 +1,230 @@
+import type { GradientStop, QRDesignConfig } from '../types/qr';
+
+export const DEFAULT_DESIGN: QRDesignConfig = {
+  stickerId: 'brackets',
+  stickerLabel: 'SCAN ME',
+  stickerSubtitle: '',
+  stickerColor: '#0A1628',
+  stickerSecondaryColor: '#2563EB',
+  frameThickness: 4,
+  frameBorderRadius: 16,
+  framePadding: 16,
+  frameShadow: 'none',
+  ctaFontFamily: 'Manrope',
+  ctaFontSize: 19,
+  ctaFontWeight: 800,
+  ctaLetterSpacing: 1.5,
+  ctaAlign: 'center',
+  ctaPosition: 'auto',
+  ctaIcon: 'none',
+
+  fgColor: '#0A1628',
+  fgFillType: 'solid',
+  fgGradientStops: [
+    { offset: 0, color: '#0A1628' },
+    { offset: 100, color: '#2563EB' },
+  ],
+  fgGradientAngle: 135,
+  useGradient: false,
+  gradientEndColor: '#2563EB',
+  gradientAngle: 135,
+
+  edgeShape: 'rounded',
+  innerEyeShape: 'auto',
+  syncEyeColor: false,
+  syncAllFinders: true,
+  eyeColor: '#2563EB',
+  innerEyeColor: '#0A1628',
+  syncOuterInnerEyeColor: false,
+  eyeColorTL: '#2563EB',
+  eyeColorTR: '#2563EB',
+  eyeColorBL: '#2563EB',
+  innerEyeColorTL: '#0A1628',
+  innerEyeColorTR: '#0A1628',
+  innerEyeColorBL: '#0A1628',
+
+  bodyShape: 'rounded',
+  moduleScale: 0.92,
+  moduleRoundness: 0.34,
+  moduleSpacing: 0.06,
+
+  logoId: 'none',
+  customLogoDataUrl: null,
+  logoScale: 0.22,
+  logoPadding: 4,
+  logoBgColor: '#FFFFFF',
+  logoTransparentBg: false,
+  logoBorderRadius: 22,
+  logoShape: 'rounded',
+  excavateLogo: true,
+
+  bgType: 'solid',
+  bgColor: '#FFFFFF',
+  bgGradientEnd: '#EFF6FF',
+  bgGradientAngle: 135,
+  bgPattern: 'dots',
+  bgPatternColor: '#CBD5E1',
+  bgImageDataUrl: null,
+  quietZoneColor: '#FFFFFF',
+
+  errorCorrection: 'M',
+  quietZoneModules: 4,
+};
+
+export interface ColorPreset {
+  id: string;
+  name: string;
+  fgColor: string;
+  fgFillType: 'solid' | 'linear' | 'radial';
+  fgGradientStops: GradientStop[];
+  fgGradientAngle: number;
+  eyeColor: string;
+  innerEyeColor: string;
+  stickerColor: string;
+  stickerSecondaryColor: string;
+  bgColor: string;
+  quietZoneColor: string;
+}
+
+export const COLOR_PRESETS: ColorPreset[] = [
+  {
+    id: 'corporate-blue',
+    name: 'Corporate Blue',
+    fgColor: '#0A1628',
+    fgFillType: 'linear',
+    fgGradientStops: [
+      { offset: 0, color: '#0A1628' },
+      { offset: 100, color: '#2563EB' },
+    ],
+    fgGradientAngle: 135,
+    eyeColor: '#2563EB',
+    innerEyeColor: '#0A1628',
+    stickerColor: '#0A1628',
+    stickerSecondaryColor: '#2563EB',
+    bgColor: '#FFFFFF',
+    quietZoneColor: '#FFFFFF',
+  },
+  {
+    id: 'royal-luxury',
+    name: 'Royal Luxury',
+    fgColor: '#1E1B18',
+    fgFillType: 'linear',
+    fgGradientStops: [
+      { offset: 0, color: '#1E1B18' },
+      { offset: 55, color: '#785816' },
+      { offset: 100, color: '#B48327' },
+    ],
+    fgGradientAngle: 135,
+    eyeColor: '#9A6F1E',
+    innerEyeColor: '#1E1B18',
+    stickerColor: '#1E1B18',
+    stickerSecondaryColor: '#C59B38',
+    bgColor: '#FFFDF8',
+    quietZoneColor: '#FFFDF8',
+  },
+  {
+    id: 'monochrome',
+    name: 'Monochrome',
+    fgColor: '#0F172A',
+    fgFillType: 'solid',
+    fgGradientStops: [
+      { offset: 0, color: '#0F172A' },
+      { offset: 100, color: '#334155' },
+    ],
+    fgGradientAngle: 135,
+    eyeColor: '#0F172A',
+    innerEyeColor: '#0F172A',
+    stickerColor: '#0F172A',
+    stickerSecondaryColor: '#475569',
+    bgColor: '#FFFFFF',
+    quietZoneColor: '#FFFFFF',
+  },
+  {
+    id: 'ocean',
+    name: 'Ocean',
+    fgColor: '#0C4A6E',
+    fgFillType: 'linear',
+    fgGradientStops: [
+      { offset: 0, color: '#0C4A6E' },
+      { offset: 50, color: '#0284C7' },
+      { offset: 100, color: '#0D9488' },
+    ],
+    fgGradientAngle: 120,
+    eyeColor: '#0369A1',
+    innerEyeColor: '#0C4A6E',
+    stickerColor: '#0C4A6E',
+    stickerSecondaryColor: '#0284C7',
+    bgColor: '#F8FAFC',
+    quietZoneColor: '#FFFFFF',
+  },
+  {
+    id: 'forest-green',
+    name: 'Forest Green',
+    fgColor: '#064E3B',
+    fgFillType: 'linear',
+    fgGradientStops: [
+      { offset: 0, color: '#064E3B' },
+      { offset: 100, color: '#15803D' },
+    ],
+    fgGradientAngle: 145,
+    eyeColor: '#15803D',
+    innerEyeColor: '#064E3B',
+    stickerColor: '#064E3B',
+    stickerSecondaryColor: '#16A34A',
+    bgColor: '#FFFFFF',
+    quietZoneColor: '#FFFFFF',
+  },
+  {
+    id: 'sunset',
+    name: 'Sunset',
+    fgColor: '#7C2D12',
+    fgFillType: 'linear',
+    fgGradientStops: [
+      { offset: 0, color: '#9A3412' },
+      { offset: 50, color: '#DC2626' },
+      { offset: 100, color: '#D97706' },
+    ],
+    fgGradientAngle: 135,
+    eyeColor: '#C2410C',
+    innerEyeColor: '#7C2D12',
+    stickerColor: '#9A3412',
+    stickerSecondaryColor: '#EA580C',
+    bgColor: '#FFFBF7',
+    quietZoneColor: '#FFFFFF',
+  },
+  {
+    id: 'cyberpunk',
+    name: 'Cyberpunk',
+    fgColor: '#0F172A',
+    fgFillType: 'linear',
+    fgGradientStops: [
+      { offset: 0, color: '#0284C7' },
+      { offset: 50, color: '#2563EB' },
+      { offset: 100, color: '#DB2777' },
+    ],
+    fgGradientAngle: 135,
+    eyeColor: '#DB2777',
+    innerEyeColor: '#0284C7',
+    stickerColor: '#090D16',
+    stickerSecondaryColor: '#06B6D4',
+    bgColor: '#FFFFFF',
+    quietZoneColor: '#FFFFFF',
+  },
+  {
+    id: 'royal-purple',
+    name: 'Royal Purple',
+    fgColor: '#3B0764',
+    fgFillType: 'linear',
+    fgGradientStops: [
+      { offset: 0, color: '#3B0764' },
+      { offset: 100, color: '#6D28D9' },
+    ],
+    fgGradientAngle: 135,
+    eyeColor: '#6D28D9',
+    innerEyeColor: '#3B0764',
+    stickerColor: '#3B0764',
+    stickerSecondaryColor: '#7C3AED',
+    bgColor: '#FFFFFF',
+    quietZoneColor: '#FFFFFF',
+  },
+];
